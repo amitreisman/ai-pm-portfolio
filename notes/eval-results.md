@@ -16,5 +16,5 @@ Added a deal breaker rule for cybersecurity. Not yet verified: the job descripti
 - 3 of 11 job descriptions could not be fetched later. Save the text on the day of labeling.
 - Root cause of the variance: the model counted 2 or 3 missing requirements; the score cap turned that into a 10-point gap across the threshold.
 
-## Decision (not built yet)
-Show a "check this" zone for scores of 35-45, because missing a good job is worse than seeing an irrelevant one.
+## Decision (built)
+Scores 35-39 now appear in the daily digest, marked "borderline", instead of waiting for the weekly list. Missing a good job is worse than seeing an irrelevant one. Jobs with a deal breaker or in excluded fields stay out.
