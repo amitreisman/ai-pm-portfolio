@@ -18,3 +18,11 @@ Added a deal breaker rule for cybersecurity. Not yet verified: the job descripti
 
 ## Decision (built)
 Scores 35-39 now appear in the daily digest, marked "borderline", instead of waiting for the weekly list. Missing a good job is worse than seeing an irrelevant one. Jobs with a deal breaker or in excluded fields stay out.
+
+## Eval 2: model comparison
+
+Same 8 jobs, 3 runs each, same prompt. Sonnet agreed with my labels in 7 of 8 jobs, in every run, and no decision flipped between runs. Haiku agreed in 3, 3 and 6 of 8, and 5 of 8 jobs flipped decision between runs. Both models were stable on clear cases and noisy near the threshold.
+
+Cost and latency were not measured reliably: every call carried about 45,000 tokens of fixed context, and haiku was unexpectedly slower.
+
+Decision: stay on Sonnet. Small sample, so this is a product judgment and not a statistical result.
